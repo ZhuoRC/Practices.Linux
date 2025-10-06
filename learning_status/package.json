@@ -1,0 +1,15 @@
+{
+  "name": "linux-learning-progress",
+  "version": "1.0.0",
+  "description": "Linux 24小时学习进度跟踪系统",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "update": "node generate_courses.js",
+    "serve:python": "python -m http.server 8000",
+    "serve:npx": "npx serve"
+  },
+  "keywords": ["linux", "learning", "education"],
+  "author": "",
+  "license": "MIT"
+}

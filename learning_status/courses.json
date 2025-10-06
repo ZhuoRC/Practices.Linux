@@ -1,0 +1,427 @@
+[
+  {
+    "id": 1,
+    "title": "终端基础",
+    "folder": "Hour_1_终端基础",
+    "description": "终端基础操作",
+    "objectives": [
+      "掌握Linux终端的基本使用方法",
+      "理解命令行界面与图形界面的区别",
+      "能够使用基本命令完成简单任务"
+    ],
+    "topics": [
+      "终端：用户与系统交互的界面",
+      "Shell：解释用户命令的程序（如Bash）",
+      "打开终端",
+      "快捷键：Ctrl+Alt+T",
+      "菜单：应用程序→系统工具→终端"
+    ]
+  },
+  {
+    "id": 2,
+    "title": "文件导航",
+    "folder": "Hour_2_文件导航",
+    "description": "文件系统导航",
+    "objectives": [
+      "掌握Linux文件系统结构",
+      "熟练使用导航相关命令",
+      "理解绝对路径和相对路径的区别"
+    ],
+    "topics": [
+      "树状目录结构",
+      "重要目录：",
+      "/ : 根目录",
+      "/home : 用户主目录",
+      "/etc : 系统配置文件"
+    ]
+  },
+  {
+    "id": 3,
+    "title": "文件操作",
+    "folder": "Hour_3_文件操作",
+    "description": "文件创建/复制/移动/删除",
+    "objectives": [
+      "掌握Linux文件基本操作命令",
+      "理解文件权限概念",
+      "能够批量操作文件"
+    ],
+    "topics": [
+      "创建、复制、移动、删除文件",
+      "文件与目录的区别",
+      "* : 匹配任意字符",
+      "? : 匹配单个字符",
+      "[] : 匹配指定范围"
+    ]
+  },
+  {
+    "id": 4,
+    "title": "文本编辑",
+    "folder": "Hour_4_文本编辑",
+    "description": "nano/vim基础",
+    "objectives": [
+      "掌握nano和vim文本编辑器基本使用",
+      "能够进行基础文本编辑操作",
+      "了解文本处理常用命令"
+    ],
+    "topics": [
+      "命令行编辑器：nano、vim",
+      "图形界面编辑器：gedit、vs code",
+      "普通模式（vim）",
+      "插入模式",
+      "命令行模式"
+    ]
+  },
+  {
+    "id": 5,
+    "title": "权限管理",
+    "folder": "Hour_5_权限管理",
+    "description": "用户和权限",
+    "objectives": [
+      "理解Linux权限系统",
+      "掌握文件权限管理命令",
+      "能够配置用户和组权限"
+    ],
+    "topics": [
+      "读(r)：4",
+      "写(w)：2",
+      "执行(x)：1",
+      "用户(u)",
+      "组(g)"
+    ]
+  },
+  {
+    "id": 6,
+    "title": "进程管理",
+    "folder": "Hour_6_进程管理",
+    "description": "进程查看和控制",
+    "objectives": [
+      "理解Linux进程概念",
+      "掌握进程监控和管理命令",
+      "能够控制进程状态"
+    ],
+    "topics": [
+      "前台进程",
+      "后台进程",
+      "守护进程",
+      "运行(R)",
+      "休眠(S)"
+    ]
+  },
+  {
+    "id": 7,
+    "title": "包管理",
+    "folder": "Hour_7_包管理",
+    "description": "apt包管理",
+    "objectives": [
+      "理解Linux包管理系统",
+      "掌握常用包管理命令",
+      "能够安装、更新和移除软件包"
+    ],
+    "topics": [
+      "Debian系：apt (dpkg)",
+      "RedHat系：dnf/yum (rpm)",
+      "通用：snap/flatpak",
+      "官方仓库",
+      "PPA（个人包存档）"
+    ]
+  },
+  {
+    "id": 8,
+    "title": "网络基础",
+    "folder": "Hour_8_网络基础",
+    "description": "网络工具和配置",
+    "objectives": [
+      "理解Linux网络配置",
+      "掌握常用网络诊断命令",
+      "能够配置基本网络服务"
+    ],
+    "topics": [
+      "OSI七层模型",
+      "TCP/IP四层模型",
+      "数据包传输过程",
+      "IP地址",
+      "子网掩码"
+    ]
+  },
+  {
+    "id": 9,
+    "title": "Shell脚本基础",
+    "folder": "Hour_9_Shell脚本基础",
+    "description": "Shell脚本入门",
+    "objectives": [
+      "理解Shell脚本的基本概念",
+      "掌握Shell脚本编写语法",
+      "能够创建实用的自动化脚本"
+    ],
+    "topics": [
+      "脚本解释器声明（#!/bin/bash）",
+      "注释使用（#）",
+      "脚本执行权限（chmod +x）",
+      "变量定义与赋值",
+      "环境变量与局部变量"
+    ]
+  },
+  {
+    "id": 10,
+    "title": "系统监控与性能",
+    "folder": "Hour_10_系统监控与性能",
+    "description": "系统资源监控与优化",
+    "objectives": [
+      "掌握系统资源监控工具",
+      "理解性能分析指标",
+      "能够诊断系统性能瓶颈"
+    ],
+    "topics": [
+      "CPU使用率",
+      "内存占用",
+      "磁盘I/O",
+      "网络吞吐量",
+      "系统级监控"
+    ]
+  },
+  {
+    "id": 11,
+    "title": "日志管理",
+    "folder": "Hour_11_日志管理",
+    "description": "日志系统与日志分析",
+    "objectives": [
+      "理解Linux日志系统架构",
+      "掌握常用日志分析工具",
+      "能够配置日志轮转和集中管理"
+    ],
+    "topics": [
+      "系统日志（syslog）",
+      "应用日志",
+      "内核日志（kernlog）",
+      "安全日志（auth.log）",
+      "emerg(0) > alert(1) > crit(2) > err(3) > warning(4) > notice(5) > info(6) > debug(7)"
+    ]
+  },
+  {
+    "id": 12,
+    "title": "服务管理",
+    "folder": "Hour_12_服务管理",
+    "description": "systemd服务管理",
+    "objectives": [
+      "理解Linux服务管理机制",
+      "掌握systemd服务管理",
+      "能够创建和管理自定义服务"
+    ],
+    "topics": [
+      "系统服务（systemd）",
+      "用户服务（user units）",
+      "临时服务（transient）",
+      "启动（start）",
+      "停止（stop）"
+    ]
+  },
+  {
+    "id": 13,
+    "title": "安全基础",
+    "folder": "Hour_13_安全基础",
+    "description": "防火墙与系统加固",
+    "objectives": [
+      "掌握Linux基本安全原则",
+      "理解防火墙配置",
+      "学会使用SELinux/AppArmor",
+      "能够进行系统加固"
+    ],
+    "topics": [
+      "最小权限原则",
+      "纵深防御",
+      "安全审计",
+      "防火墙（iptables/nftables）",
+      "强制访问控制（SELinux/AppArmor）"
+    ]
+  },
+  {
+    "id": 14,
+    "title": "网络服务配置",
+    "folder": "Hour_14_网络服务配置",
+    "description": "Web服务器与数据库配置",
+    "objectives": [
+      "掌握常见网络服务配置",
+      "能够部署Web服务器",
+      "理解负载均衡原理",
+      "学会配置数据库服务"
+    ],
+    "topics": [
+      "静态内容服务",
+      "动态内容处理",
+      "反向代理",
+      "关系型数据库（MySQL/PostgreSQL）",
+      "NoSQL数据库（MongoDB/Redis）"
+    ]
+  },
+  {
+    "id": 15,
+    "title": "容器技术基础",
+    "folder": "Hour_15_容器技术基础",
+    "description": "Docker基础",
+    "objectives": [
+      "理解容器技术原理",
+      "掌握Docker核心概念",
+      "能够创建和管理容器",
+      "学会构建自定义镜像"
+    ],
+    "topics": [
+      "轻量级虚拟化",
+      "进程隔离（cgroups/namespaces）",
+      "镜像分层结构",
+      "Docker引擎",
+      "容器编排（Kubernetes）"
+    ]
+  },
+  {
+    "id": 16,
+    "title": "自动化部署",
+    "folder": "Hour_16_自动化部署",
+    "description": "Ansible基础",
+    "objectives": [
+      "掌握Ansible安装和基础配置",
+      "理解Inventory清单管理",
+      "学会使用核心模块",
+      "能够编写基本Playbook"
+    ],
+    "topics": [
+      "自动化部署基础知识",
+      "自动化部署实践应用",
+      "自动化部署常见问题"
+    ]
+  },
+  {
+    "id": 17,
+    "title": "Shell脚本进阶",
+    "folder": "Hour_17_Shell脚本进阶",
+    "description": "高级脚本编写",
+    "objectives": [
+      "掌握Shell函数定义和使用",
+      "熟练运用数组操作",
+      "学会脚本调试和错误处理",
+      "能够编写复杂的自动化脚本"
+    ],
+    "topics": [
+      "Shell脚本进阶基础知识",
+      "Shell脚本进阶实践应用",
+      "Shell脚本进阶常见问题"
+    ]
+  },
+  {
+    "id": 18,
+    "title": "文本处理",
+    "folder": "Hour_18_文本处理",
+    "description": "awk高级用法",
+    "objectives": [
+      "掌握awk文本处理基础和高级技巧",
+      "熟练使用sed进行文本替换和编辑",
+      "能够处理日志文件和结构化数据"
+    ],
+    "topics": [
+      "文本处理基础知识",
+      "文本处理实践应用",
+      "文本处理常见问题"
+    ]
+  },
+  {
+    "id": 19,
+    "title": "SSH安全加固",
+    "folder": "Hour_19_SSH安全加固",
+    "description": "SSH高级配置",
+    "objectives": [
+      "掌握SSH密钥认证配置",
+      "理解SSH配置文件参数",
+      "学会防护SSH暴力破解",
+      "能够实现SSH多层防护"
+    ],
+    "topics": [
+      "SSH安全加固基础知识",
+      "SSH安全加固实践应用",
+      "SSH安全加固常见问题"
+    ]
+  },
+  {
+    "id": 20,
+    "title": "防火墙进阶",
+    "folder": "Hour_20_防火墙进阶",
+    "description": "nftables高级配置",
+    "objectives": [
+      "掌握UFW的高级配置技巧",
+      "理解防火墙规则优先级和匹配顺序",
+      "学会配置端口转发和NAT",
+      "实现复杂的安全策略"
+    ],
+    "topics": [
+      "防火墙进阶基础知识",
+      "防火墙进阶实践应用",
+      "防火墙进阶常见问题"
+    ]
+  },
+  {
+    "id": 21,
+    "title": "Git版本控制",
+    "folder": "Hour_21_Git版本控制",
+    "description": "Git基础与协作",
+    "objectives": [
+      "理解版本控制的重要性和基本概念",
+      "掌握Git的核心命令和工作流程",
+      "能够使用Git进行代码管理和团队协作",
+      "学会解决常见的Git问题"
+    ],
+    "topics": [
+      "本地版本控制",
+      "集中式版本控制",
+      "分布式版本控制",
+      "Blob",
+      "Tree"
+    ]
+  },
+  {
+    "id": 22,
+    "title": "性能调优实战",
+    "folder": "Hour_22_性能调优实战",
+    "description": "系统优化案例",
+    "objectives": [
+      "掌握性能分析工具使用",
+      "识别系统性能瓶颈",
+      "实施针对性优化方案"
+    ],
+    "topics": [
+      "性能调优实战基础知识",
+      "性能调优实战实践应用",
+      "性能调优实战常见问题"
+    ]
+  },
+  {
+    "id": 23,
+    "title": "容器编排基础",
+    "folder": "Hour_23_容器编排基础",
+    "description": "Docker Compose",
+    "objectives": [
+      "掌握Docker Compose的安装和配置",
+      "理解compose.yml文件结构和语法",
+      "学会编排多容器应用",
+      "掌握网络和存储配置"
+    ],
+    "topics": [
+      "容器编排基础基础知识",
+      "容器编排基础实践应用",
+      "容器编排基础常见问题"
+    ]
+  },
+  {
+    "id": 24,
+    "title": "综合项目",
+    "folder": "Hour_24_综合项目",
+    "description": "实际应用项目部署",
+    "objectives": [
+      "综合运用前23小时所学知识",
+      "完成一个实际的Linux系统项目",
+      "掌握项目部署和运维流程"
+    ],
+    "topics": [
+      "综合项目基础知识",
+      "综合项目实践应用",
+      "综合项目常见问题"
+    ]
+  }
+]

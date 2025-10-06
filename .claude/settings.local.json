@@ -1,0 +1,30 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(for:*)",
+      "Bash(do echo \"=== $dir ===\")",
+      "Bash(ls:*)",
+      "Bash(done)",
+      "Bash(while read dir)",
+      "Bash(xargs -I {} sh -c 'echo \"\"\"\"Directory: {}\"\"\"\"; ls \"\"\"\"{}\"\"\"\"')",
+      "Bash(rm:*)",
+      "Bash(node:*)",
+      "Bash(cat:*)",
+      "Bash(tree:*)",
+      "Bash(do echo \"$dir\")",
+      "Bash(bash:*)",
+      "Bash(do echo \"Hour_$hour:\")",
+      "Bash(wc:*)",
+      "Bash(do echo \"=== Hour $i ===\")",
+      "Bash(do if [ -d \"$dir\" ])",
+      "Bash(then echo \"=== $dir ===\")",
+      "Bash(fi)",
+      "Bash(mv:*)",
+      "Bash(git init:*)",
+      "Bash(git remote add:*)",
+      "Bash(git add:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
